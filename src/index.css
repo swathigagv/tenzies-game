@@ -1,0 +1,68 @@
+*{
+  box-sizing: border-box;
+  width:100%;
+  border-radius: 5px;
+}
+body{
+  margin:0;
+  display: flex;
+  flex-direction: column;
+  background-color: #082338;
+  padding: 20px;
+  height: 100vh;
+}
+div#root {
+  height: 100%;
+  width:100%;
+}
+
+main {
+  background-color: #F5F5F5;
+  height: 100%;
+  text-align: center;
+  display:flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  justify-items: center;
+}
+.die-container{
+  display: grid;
+  justify-items: center;
+  grid-template: auto auto /repeat(5,1fr);
+  gap: 15px;
+}
+.die-container button{
+  box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.15);
+  height:70px;
+  width:80px;
+  border-radius:5px;
+  background-color: #F5F5F5;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: large;
+  font-weight: bold;
+  align-items: center;
+  cursor:pointer;
+}
+button{
+  align-items: center;
+}
+
+.roll button{
+  height:70px;
+  width:auto;
+  border-radius: 5px;
+  cursor:pointer;
+  background-color: violet;
+  color:black;
+  font-size: medium;
+  font-weight: bold;
+  margin-top: 2px; /* Add some space above the button */
+  box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.15);
+  padding-left:15px;
+  padding-right: 15px;
+}
+.sr-only p{
+     font-weight: bold;
+     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+     color: rebeccapurple;
+}
