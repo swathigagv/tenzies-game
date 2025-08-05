@@ -1,12 +1,30 @@
-# React + Vite
+# Tenzies
+🎮 About This Project
+Tenzies Game is a simple and addictive dice game built using React.js, JavaScript, and Vite. The main objective is to roll multiple dice until all show the same number. Players can "freeze" the dice that have matching numbers and re-roll the rest. A real-time timer tracks how long the user takes to win the game, adding a competitive twist.
+This project helped me practice React fundamentals, including state management, conditional rendering, component reusability, and performance optimization using Vite.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🧩 Gameplay Rules
+    • You start with 6 to 8 dice randomly rolled.
+    • Click a die to freeze it (it will not roll on the next turn).
+    • Continue rolling the unfrozen dice until all dice show the same number.
+    • Once all dice match, you win and can restart the game.
+    • A timer keeps track of how long the game takes.
 
-Currently, two official plugins are available:
+🛠️ Technologies Used
+    • React.js – Component-based UI
+    • JavaScript (ES6+) – Logic and interactivity
+    • Vite – Fast build tool and dev server
+    • HTML5 & CSS3 – Layout and styling
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Features
+    • 🎲 Dice roll logic and animation
+    • ❄️ Click-to-freeze dice
+    • 🏆 Win detection and celebration
+    • ⏱️ Live timer to track play duration
+    • 🔁 Play-again functionality
+    • 📱 Responsive design for all screen sizes
 
-## Expanding the ESLint configuration
+📷 Screenshots
+<img width="1295" height="650" alt="image" src="https://github.com/user-attachments/assets/e7407d0a-4842-42cb-b8f0-9c188448a460" />
+<img width="1295" height="650" alt="Screenshot from 2025-08-05 21-29-00" src="https://github.com/user-attachments/assets/46325b7d-7327-4517-8e9f-aa45777699b0" />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
