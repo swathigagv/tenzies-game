@@ -12,7 +12,7 @@ This project helped me practice React fundamentals, including state management, 
 
 🚀 Live Demo
 
-👉 https://vercel.com/swathiga-g-vs-projects/tenziesgame 
+👉 https://tenziesgame-omega.vercel.app/ 
 
 🧩 Gameplay Rules
 
